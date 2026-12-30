@@ -1592,6 +1592,7 @@ You can also use Google dork to search blogger profile
 - [BOTW](https://botw.org/)
 - [opencorporates](https://opencorporates.com/)
 - [auregistre FR](https://auregistre.fr/) Free timeline of French companies from BODACC and Sirene: officers, changes, insolvency proceedings, filed accounts; open JSON API and MCP server, no account
+- [liveVAT company search GR](https://livevat.gr/anazitisi-etaireias) Free search of Greek companies (the legal forms AE, EPE and IKE) by name or VAT number: whether they are active and, where the accounts they published can be read, turnover, profit and liabilities; in Greek, no account
 - [Data OCCRP](https://data.occrp.org/)
 - [OSINT Maps](https://cybdetective.com/osintmap/)
 - [Tripadvisor](https://www.tripadvisor.com/)
